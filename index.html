@@ -1,0 +1,80 @@
+<header>
+<div class="logo">
+<img src="images/logo-placeholder.png" alt="Accessible Design Co. Logo">
+</div>
+<nav role="navigation" aria-label="Main Navigation">
+<ul class="nav-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About Us</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+<h1>Welcome to Accessible Design Co.</h1>
+<p>Creating websites everyone can enjoy.</p>
+<a href="#contact" class="btn">Get in Touch</a>
+</section>
+
+<section id="about">
+<h2>About Us</h2>
+<p>We specialize in accessible, user-friendly web design for all audiences.</p>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+<div class="services-grid">
+<article>
+<img src="images/service1.png" alt="Web Design Icon">
+<h3>Web Design</h3>
+<p>Beautiful, responsive websites.</p>
+</article>
+<article>
+<img src="images/service2.png" alt="SEO Icon">
+<h3>SEO Optimization</h3>
+<p>Improve visibility online.</p>
+</article>
+<article>
+<img src="images/service3.png" alt="Consulting Icon">
+<h3>Consulting</h3>
+<p>Expert advice for accessibility.</p>
+</article>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<form aria-labelledby="contact-form-title">
+<h3 id="contact-form-title">Get in Touch</h3>
+
+<label for="name">Name:</label>
+<input type="text" id="name" name="name" required aria-describedby="name-desc">
+<span id="name-desc">Please enter your full name.</span>
+
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" required aria-describedby="email-desc">
+<span id="email-desc">We'll never share your email.</span>
+
+<label for="subject">Subject:</label>
+<input type="text" id="subject" name="subject" required>
+
+<label for="message">Message:</label>
+<textarea id="message" name="message" required></textarea>
+
+<button type="submit">Send Message</button>
+</form>
+</section>
+</main>
+
+<footer>
+<p>&copy; 2025 Accessible Design Co.</p>
+<div class="social-links">
+<a href="#" aria-label="Facebook page">Facebook</a>
+<a href="#" aria-label="Twitter page">Twitter</a>
+<a href="#" aria-label="LinkedIn page">LinkedIn</a>
+</div>
+<p>Contact: info@accessibledesignco.com</p>
+</footer>
